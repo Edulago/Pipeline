@@ -1,0 +1,6 @@
+@ApiPipeline_HostAddress = http://localhost:5062
+
+GET {{ApiPipeline_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
